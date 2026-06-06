@@ -1,0 +1,14 @@
+# GPU version — requires NVIDIA CUDA 11.x or 12.x
+# Replace onnxruntime with onnxruntime-gpu
+
+insightface==0.7.3
+onnxruntime-gpu==1.17.1
+opencv-python==4.9.0.80
+numpy==1.26.4
+flask==3.0.3
+flask-cors==4.0.0
+mysql-connector-python==8.4.0
+werkzeug==3.0.3
+python-dotenv==1.0.1
+requests==2.32.3
+scipy==1.13.0

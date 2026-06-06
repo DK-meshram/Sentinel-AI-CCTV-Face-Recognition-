@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+touch.env
+
+# SENTINEL runtime files — don't commit these
+known_faces.pkl
+alert_email.txt
+static/captures/
+
+# Model files — too large for GitHub
+*.h5
+*.pt
+*.onnx
+*.pkl
+
+# InsightFace model cache
+.insightface/
+
+# Dataset files
+dataset/
+age_gender*
+
+# Old system files
+compreface_setup/
+
+# Personal photos
+images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
